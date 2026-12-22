@@ -66,7 +66,8 @@ The Movie App allows users to browse movies, view details, and watch the latest 
 ![Tablet2](screenshots/screenshot_tablet2.png)
 ## Usage
 
-Required: **Android Gradle Plugin (AGP) 8.9**
+Required: **- **Gradle JDK 17–22** (17 recommended)**
+(Settings > Build, Execution, Deployment > Build Tools > Gradle)
 
 **Before Running The App**:
 
