@@ -10,7 +10,7 @@ data class MovieDetailsResponse(
     val backdropPath: String?,
     @SerializedName("belongs_to_collection")
     val belongsToCollection: BelongsToCollection?,
-    val budget: Int?,
+    val budget: Long?,
     val genres: List<Genre>?,
     val homepage: String?,
     val id: Int,
@@ -32,7 +32,7 @@ data class MovieDetailsResponse(
     val productionCountries: List<ProductionCountry>?,
     @SerializedName("release_date")
     val releaseDate: String?,
-    val revenue: Int?,
+    val revenue: Long?,
     val runtime: Int?,
     @SerializedName("spoken_languages")
     val spokenLanguages: List<SpokenLanguage>?,
